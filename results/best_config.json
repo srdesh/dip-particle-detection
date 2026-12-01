@@ -1,0 +1,12 @@
+{
+  "filter": "none",
+  "filter_ksize": 5,
+  "threshold": "otsu",
+  "adaptive_block": 51,
+  "adaptive_c": -5.0,
+  "morphology": "none",
+  "morph_ksize": 3,
+  "fill_holes": true,
+  "min_area": 10,
+  "connectivity": 4
+}
