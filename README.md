@@ -77,32 +77,32 @@ For comparing, batch, and report generating.
 
 ### Methodology Directories
 
-Image processing              `sem_particles/preprocessing.py`
+Image processing              	`sem_particles/preprocessing.py`
 
-Segmentation	 		            `sem_particles/segmentation.py`
+Segmentation	 		`sem_particles/segmentation.py`
 
-Morphological processing	    `sem_particles/morphology.p`
+Morphological processing	`sem_particles/morphology.p`
 
-Particle detection		        `sem_particles/detection.py`
+Particle detection		`sem_particles/detection.py`
 
 Feature extraction & analysis	`sem_particles/features.py`
 
-Evaluation 			              `sem_particles/evaluation.py" & "ground_truth.py`
+Evaluation 			`sem_particles/evaluation.py` & `ground_truth.py`
 
-All parameters are in		      `sem_particles/config.py`
+All parameters are in		`sem_particles/config.py`
 
 ---
 
 ### Results Directories
 
-All the results			             `results` (folder)
+All the results				`results` (folder)
 
-Chosen by compare		             `results/best_config.json`
+Chosen by compare		        `results/best_config.json`
 
-Config used for the batch run	   `results/batch_config.json`
+Config used for the batch run	   	`results/batch_config.json`
 
-All the csv file metrics	       `results/tables/`
+All the csv file metrics	       	`results/tables/`
 
-All generated figures or images  `results/figures/`
+All generated figures or images  	`results/figures/`
 
 

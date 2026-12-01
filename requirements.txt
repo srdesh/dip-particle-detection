@@ -7,4 +7,3 @@ scikit-image>=0.21
 tqdm>=4.65
 jupyter
 pytest
-python-pptx>=1.0
