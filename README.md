@@ -19,7 +19,7 @@ Link: https://data.mendeley.com/datasets/tj4syyj9mr/1
 
 ---
 
-### Requirement or Technologies Used
+### Requirement or Technologies used
 
 Project was built and tested with following version of tools and environments.
 
@@ -51,7 +51,7 @@ Project was built and tested with following version of tools and environments.
 
 ---
 
-### Download the project
+### Download the project ⬇️
 
 Some result files are stored with **Git LFS** (Large File Storage) because they are large
 (for example `results/tables/ground_truth_particles.csv.gz`, about 98 MB).
@@ -86,7 +86,7 @@ git lfs pull
 
 ---
 
-### Setup (bash command)
+### Setup (bash command) 🛠️
 
 1. Create python environment:
 
@@ -108,22 +108,22 @@ pip install -r requirements.txt
 
 ---
 
-### Main Running
+### Running (main program) 🚀
 
-- Run in terminal for comparing, batch, and report generating:
+1. Run in terminal for comparing, batch, and report generating:
  
 ```bash
 python main.py all
 ```
 
-- Run in terminal to get each stage, analysis, and results:
+2. Run in terminal to get each stage, analysis, and results:
 
 ```bash
 jupyter notebook analysis.ipynb
 ```
 
 
-**Other Testing Runs**
+**Other Runs (testing purpose)**
 
 - Run `python main.py demo --image a001`
 Runs the pipeline on one image and saves step-by-step figures, a histogram and a feature CSV.
@@ -136,7 +136,7 @@ Runs the chosen configuration on all 2,048 images.
 
 ---
 
-### All the Directories
+### All the Directories (for file exploration)
 
 
 #### Dataset
