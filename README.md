@@ -13,7 +13,7 @@ powder particles from the background in synthetic SEM images?
 
 Dataset:
 A large dataset of synthetic SEM images of powder materials and their ground truth 3D structures
-Link: https://data.mendeley.com/datasets/tj4syyj9mr/1?utm_source=chatgpt.com
+Link: https://data.mendeley.com/datasets/tj4syyj9mr/1
 
 ![Project Screenshot](results/figures/demo/a001_pipeline.png)
 
