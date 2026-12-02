@@ -4,6 +4,9 @@ Description:
 Scanning electron microscope (SEM) images of powder materials carry valuable information about particle size, shape and distribution, but measuring thousands
 of particles by hand is slow and subjective. This project investigates how effectively classical digital image processing can segment powder particles from the background.
 
+A five-stage pipeline was implemented in Python with OpenCV: grayscale conversion and median filtering, Otsu and adaptive thresholding, morphological processing, connected component detection, and the extraction of four features per particle (area, perimeter, diameter and
+circularity). 2,048 powder images with 8 particle size distributions, each has 256 images size of 512x512 pixels, used for this project from DeCost and Holm synthetic SEM dataset.
+
 Created by:
 Salman Rahman Desh
 
@@ -14,6 +17,8 @@ University of Winnipeg, MB, Canada
 Research question:
 How effectively can digital image processing techniques segment
 powder particles from the background in synthetic SEM images?
+
+![Project Screenshot](results/figures/architecture.png)
 
 ---
 
