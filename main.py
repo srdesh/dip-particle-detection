@@ -1,28 +1,3 @@
-#!/usr/bin/env python
-"""Particle Detection and Size Analysis of Powder Materials Using Synthetic SEM Images.
-
-Research question: How effectively can digital image processing techniques segment
-powder particles from the background in synthetic SEM images?
-
-Commands
---------
-  demo     Run the pipeline on one image and save step-by-step figures + feature table.
-  compare  Evaluate every combination of filter x threshold x morphology x connectivity
-           on a stratified sample and pick the best configuration.
-  batch    Run the chosen configuration over the dataset (default: all 2,048 images),
-           saving per-image metrics, per-particle features and ground-truth sizes.
-  report   Build figures and a markdown summary from the batch / compare tables.
-  all      compare -> batch -> report.
-
-Examples
---------
-  python main.py demo
-  python main.py compare --per-class 4
-  python main.py batch                # all images, best config from `compare`
-  python main.py batch --per-class 16 # quicker run
-  python main.py report
-"""
-
 from __future__ import annotations
 
 import argparse
@@ -35,7 +10,7 @@ from pathlib import Path
 
 import matplotlib
 
-matplotlib.use("Agg")  # file output only; the notebook uses the inline backend
+matplotlib.use("Agg")
 import numpy as np
 import pandas as pd
 
@@ -75,7 +50,7 @@ def n_workers(arg: int | None) -> int:
     return arg or max(1, (os.cpu_count() or 2) - 1)
 
 
-# --------------------------------------------------------------------------- demo
+# Demo test
 def cmd_demo(args):
     index = ds.discover(args.dataset)
     if args.image:
@@ -112,7 +87,7 @@ def cmd_demo(args):
     print(f"Figures -> {out.relative_to(ROOT)}/")
 
 
-# ------------------------------------------------------------------------ compare
+# Compare
 def all_configs(base: PipelineConfig) -> list[PipelineConfig]:
     out = []
     for f, t, m, c in itertools.product(FILTERS, THRESHOLDS, MORPHOLOGY, CONNECTIVITY):
@@ -177,7 +152,7 @@ def cmd_compare(args):
     print(f"\nBest: {best_cfg.short_name()}  -> saved to {BEST_CONFIG.relative_to(ROOT)}")
 
 
-# -------------------------------------------------------------------------- batch
+# Batch test
 def _batch_worker(job):
     row, cfg = job
     try:
@@ -231,7 +206,7 @@ def cmd_batch(args):
         cmd_report(args)
 
 
-# ------------------------------------------------------------------------- report
+# Generate report
 def cmd_report(args):
     from scipy.stats import ks_2samp
 
@@ -311,7 +286,7 @@ def _md_table(df: pd.DataFrame) -> str:
     return "\n".join(out)
 
 
-# ------------------------------------------------------------------------ helpers
+# Helpers
 def _run_parallel(fn, jobs, workers):
     w = n_workers(workers)
     results = []

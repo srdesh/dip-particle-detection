@@ -32,11 +32,42 @@ Link: https://data.mendeley.com/datasets/tj4syyj9mr/1
 
 ---
 
-### Setup (bash command)
+### Download the project
+
+Some result files are stored with **Git LFS** (Large File Storage) because they are large
+(for example `results/tables/ground_truth_particles.csv.gz`, about 98 MB).
+Install Git LFS **before** cloning, otherwise those files arrive as small placeholder text files.
+
+1. Install Git LFS:
+   - macOS: `brew install git-lfs`
+   - Windows: included with [Git for Windows](https://git-scm.com/download/win)
+   - Linux: `sudo apt install git-lfs`
+
+2. Turn it on (once per computer):
 
 ```bash
-cd application
+git lfs install
 ```
+
+3. Clone the repository (LFS files download automatically):
+
+```bash
+git clone https://github.com/srdesh/dip-particle-detection.git
+```
+
+```bash
+cd dip-particle-detection
+```
+
+4. Run this inside the project folder to download the real files:
+
+```bash
+git lfs pull
+```
+
+---
+
+### Setup (bash command)
 
 ```bash
 python3 -m venv .venv
@@ -57,7 +88,7 @@ Dataset directory is "application/dataset/"
 
 ### Running
 
-- Run `jupyter notebook notebooks/analysis.ipynb`
+- Run `jupyter notebook analysis.ipynb`
 To get each stage, analysis, and results.
 
 - Run `python main.py demo --image a001`
