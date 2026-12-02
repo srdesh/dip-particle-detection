@@ -4,7 +4,7 @@ Created by:
 Salman Rahman Desh
 
 Course:
-GACS-7205 Digital Image Processing
+GACS-7205 Digital Image Processing, 
 University of Winnipeg, MB, Canada
 
 Research question:
