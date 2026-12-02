@@ -69,13 +69,19 @@ git lfs pull
 
 ### Setup (bash command)
 
+1. Create python environment:
+
 ```bash
 python3 -m venv .venv
 ```
 
+2. Activate python environment:
+
 ```bash
 source .venv/bin/activate
 ```
+
+3. Install all the applications listed in requirements text file:
 
 ```
 pip install -r requirements.txt
