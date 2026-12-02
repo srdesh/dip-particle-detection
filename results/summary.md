@@ -7,16 +7,16 @@ Images: 2047  |  particles measured: 499,230  |  ground-truth particles (visible
 
 | config | px_iou | px_precision | px_recall | obj_recall | circularity | runtime_ms |
 |---|---|---|---|---|---|---|
-| none|otsu|none|cc4 | 0.901 | 0.969 | 0.928 | 0.382 | 0.958 | 93.133 |
-| none|otsu|none|cc8 | 0.901 | 0.969 | 0.928 | 0.371 | 0.957 | 17.089 |
-| none|otsu|open_close|cc4 | 0.901 | 0.966 | 0.930 | 0.316 | 0.948 | 16.135 |
-| none|otsu|open_close|cc8 | 0.901 | 0.966 | 0.930 | 0.311 | 0.947 | 16.140 |
-| none|otsu|open|cc4 | 0.900 | 0.970 | 0.926 | 0.382 | 0.956 | 16.687 |
-| none|otsu|open|cc8 | 0.900 | 0.970 | 0.926 | 0.372 | 0.956 | 16.775 |
-| median|otsu|none|cc4 | 0.893 | 0.968 | 0.920 | 0.296 | 0.944 | 16.005 |
-| median|otsu|none|cc8 | 0.893 | 0.968 | 0.920 | 0.294 | 0.944 | 15.957 |
-| median|otsu|open|cc4 | 0.892 | 0.969 | 0.919 | 0.297 | 0.940 | 15.852 |
-| median|otsu|open|cc8 | 0.892 | 0.969 | 0.919 | 0.296 | 0.940 | 16.560 |
+| none|otsu|none|cc4 | 0.901 | 0.969 | 0.928 | 0.382 | 0.958 | 91.317 |
+| none|otsu|none|cc8 | 0.901 | 0.969 | 0.928 | 0.371 | 0.957 | 16.252 |
+| none|otsu|open_close|cc4 | 0.901 | 0.966 | 0.930 | 0.316 | 0.948 | 16.914 |
+| none|otsu|open_close|cc8 | 0.901 | 0.966 | 0.930 | 0.311 | 0.947 | 16.368 |
+| none|otsu|open|cc4 | 0.900 | 0.970 | 0.926 | 0.382 | 0.956 | 16.855 |
+| none|otsu|open|cc8 | 0.900 | 0.970 | 0.926 | 0.372 | 0.956 | 16.944 |
+| median|otsu|none|cc4 | 0.893 | 0.968 | 0.920 | 0.296 | 0.944 | 15.518 |
+| median|otsu|none|cc8 | 0.893 | 0.968 | 0.920 | 0.294 | 0.944 | 15.540 |
+| median|otsu|open|cc4 | 0.892 | 0.969 | 0.919 | 0.297 | 0.940 | 18.317 |
+| median|otsu|open|cc8 | 0.892 | 0.969 | 0.919 | 0.296 | 0.940 | 16.120 |
 
 ## Overall metrics (per-image mean ± std)
 

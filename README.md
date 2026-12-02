@@ -15,8 +15,6 @@ Research question:
 How effectively can digital image processing techniques segment
 powder particles from the background in synthetic SEM images?
 
-![Project Screenshot](results/figures/demo/a001_pipeline.png)
-
 ---
 
 ### Software and dependency requirements
@@ -131,6 +129,7 @@ python main.py all
 jupyter notebook analysis.ipynb
 ```
 
+![Project Screenshot](results/figures/demo/a001_pipeline.png)
 ![Project Screenshot](results/figures/size_distributions.png)
 
 
