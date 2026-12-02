@@ -1,5 +1,9 @@
 # Particle Detection and Size Analysis of Powder Materials Using Synthetic SEM Images
 
+Description:
+Scanning electron microscope (SEM) images of powder materials carry valuable information about particle size, shape and distribution, but measuring thousands
+of particles by hand is slow and subjective. This project investigates how effectively classical digital image processing can segment powder particles from the background.
+
 Created by:
 Salman Rahman Desh
 
@@ -11,15 +15,11 @@ Research question:
 How effectively can digital image processing techniques segment
 powder particles from the background in synthetic SEM images?
 
-Dataset:
-A large dataset of synthetic SEM images of powder materials and their ground truth 3D structures
-Link: https://data.mendeley.com/datasets/tj4syyj9mr/1
-
 ![Project Screenshot](results/figures/demo/a001_pipeline.png)
 
 ---
 
-### Requirement or Technologies used
+### Software and dependency requirements
 
 Project was built and tested with following version of tools and environments.
 
@@ -86,7 +86,7 @@ git lfs pull
 
 ---
 
-### Setup (bash command) 🛠️
+### Installation & Environment Setup (bash command) 🛠️
 
 1. Create python environment:
 
@@ -108,6 +108,15 @@ pip install -r requirements.txt
 
 ---
 
+### Datasource
+
+For this project I'm using "A large dataset of synthetic SEM images of powder materials and their ground truth 3D structures"
+Link: https://data.mendeley.com/datasets/tj4syyj9mr/1
+
+This dataset already included in git repository. Which can be found over here: `application/dataset/`
+
+---
+
 ### Running (main program) 🚀
 
 1. Run in terminal for comparing, batch, and report generating:
@@ -121,6 +130,8 @@ python main.py all
 ```bash
 jupyter notebook analysis.ipynb
 ```
+
+![Project Screenshot](results/figures/size_distributions.png)
 
 
 **Other Runs (testing purpose)**
@@ -136,7 +147,7 @@ Runs the chosen configuration on all 2,048 images.
 
 ---
 
-### All the Directories (for file exploration)
+### Repository Structure (for file exploration)
 
 
 #### Dataset
