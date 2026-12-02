@@ -55,7 +55,7 @@ Project was built and tested with following version of tools and environments.
 
 Some result files are stored with **Git LFS** (Large File Storage) because they are large
 (for example `results/tables/ground_truth_particles.csv.gz`, about 98 MB).
-Install Git LFS **before** cloning, otherwise those files arrive as small placeholder text files.
+Install Git LFS before cloning, otherwise those files arrive as small placeholder text files.
 
 1. Install Git LFS:
    - macOS: `brew install git-lfs`
@@ -78,7 +78,7 @@ git clone https://github.com/srdesh/dip-particle-detection.git
 cd dip-particle-detection
 ```
 
-4. Run this inside the project folder to download the real files:
+4. Run this inside the project folder to download the real large files, otherwise arrive as small placeholder text files:
 
 ```bash
 git lfs pull
@@ -106,15 +106,17 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Dataset directory is "application/dataset/"
-
-
 ---
 
-### Running
+### Main Running
+
+- Run `python main.py all`
+For comparing, batch, and report generating.
 
 - Run `jupyter notebook analysis.ipynb`
 To get each stage, analysis, and results.
+
+#### Other Testing Runs
 
 - Run `python main.py demo --image a001`
 Runs the pipeline on one image and saves step-by-step figures, a histogram and a feature CSV.
@@ -127,9 +129,11 @@ Runs the chosen configuration on all 2,048 images.
 - Run `python main.py batch --per-class 16`
 Quicker batch run on 16 images per class.
 
+---
 
-- Run `python main.py all`
-For comparing, batch, and report generating.
+### Dataset Directory
+
+Get the dataset			`application/dataset/`
 
 ---
 
