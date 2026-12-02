@@ -110,34 +110,41 @@ pip install -r requirements.txt
 
 ### Main Running
 
-- Run `python main.py all`
-For comparing, batch, and report generating.
+- Run in terminal for comparing, batch, and report generating:
+ 
+```bash
+python main.py all
+```
 
-- Run `jupyter notebook analysis.ipynb`
-To get each stage, analysis, and results.
+- Run in terminal to get each stage, analysis, and results:
 
-#### Other Testing Runs
+```bash
+jupyter notebook analysis.ipynb
+```
+
+
+**Other Testing Runs**
 
 - Run `python main.py demo --image a001`
 Runs the pipeline on one image and saves step-by-step figures, a histogram and a feature CSV.
 
 - Run `python main.py compare --per-class 4`
 Runs all 24 method combinations (2 filters × 2 thresholds × 3 morphology × 2 connectivities) and saves the best one to `results/best_config.json`
+
 - Run `python main.py batch`
 Runs the chosen configuration on all 2,048 images.
 
-- Run `python main.py batch --per-class 16`
-Quicker batch run on 16 images per class.
-
 ---
 
-### Dataset Directory
+### All the Directories
+
+
+#### Dataset
 
 Get the dataset			`application/dataset/`
 
----
 
-### Methodology Directories
+#### Methodology Directories
 
 Image processing              	`sem_particles/preprocessing.py`
 
@@ -153,9 +160,8 @@ Evaluation 			`sem_particles/evaluation.py` & `ground_truth.py`
 
 All parameters are in		`sem_particles/config.py`
 
----
 
-### Results Directories
+#### Results Directories
 
 All the results				`results` (folder)
 
