@@ -20,15 +20,34 @@ Link: https://data.mendeley.com/datasets/tj4syyj9mr/1
 ---
 
 ### Requirement or Technologies Used
-- opencv-python >= 4.8 (threshold, filter)
-- numpy >= 1.24 (calculation)
-- pandas >= 2.0 (csv table)
-- matplotlib >= 3.8 (visualization)
-- scipy >= 1.10 (calculation work with numpy)
-- scikit-image >= 0.21 (segmentation, analysis)
-- tqdm >= 4.65 (terminal progress bar)
-- jupyter (run snippet code)
-- pytest (small unit test)
+
+Project was built and tested with following version of tools and environments.
+
+**Programming language**
+- Python 3.11.9
+
+**Python libraries**
+- opencv-python 5.1.0 (grayscale, median filter, Otsu and adaptive threshold, morphology, connected components)
+- numpy 2.4.6 (array and pixel calculations)
+- pandas 3.1.1 (results tables and CSV files)
+- scipy 1.17.1 (associated with bumpy)
+- matplotlib 3.11.2 (figures and plots)
+- scikit-image 0.26.0 (segmentation, analysis)
+- tqdm 4.70.1 (terminal progress bar for batch runs)
+- pytest 9.2.0 (unit tests)
+
+**Notebook environment**
+- Jupyter 1.1.1
+- Jupyter Notebook 7.6.5
+- JupyterLab 4.6.6
+- IPython 9.19.1
+- ipykernel 7.4.0
+
+**Applications and tools**
+- Visual Studio Code 1.148.0
+- Git 2.56.1
+- Git LFS 3.8.1
+- macOS 26.3 (Apple Silicon)
 
 ---
 
