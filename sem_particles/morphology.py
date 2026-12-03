@@ -1,4 +1,4 @@
-"""Stage 3 - Morphological processing: opening, closing, hole filling, small-object removal."""
+#Stage 3 - Morphological processing: opening, closing, hole filling, small-object removal
 
 from __future__ import annotations
 

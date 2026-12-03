@@ -1,19 +1,4 @@
-"""Stage 2 - Segmentation: thresholding into a particle / background binary mask.
-
-Particles are bright on a dark background, so foreground = intensity above threshold.
-Two methods are used:
-
-Otsu (global)
-    One threshold T for the whole image, chosen automatically from the histogram so
-    that it maximises the between-class variance of background and particles:
-        sigma_B^2(T) = w0(T) * w1(T) * (mu0(T) - mu1(T))^2
-    where w0, w1 are the fractions of pixels below / above T and mu0, mu1 their means.
-
-Adaptive (local)
-    A separate threshold for every pixel, computed from its neighbourhood:
-        T(x, y) = Gaussian-weighted mean of the block x block window around (x, y) - C
-    With C < 0 a pixel must be brighter than its local mean by |C| to count as particle.
-"""
+#Stage 2 - Segmentation: thresholding into a particle
 
 from __future__ import annotations
 

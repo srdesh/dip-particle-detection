@@ -1,9 +1,4 @@
-"""Stage 1 - Image processing: grayscale conversion and median filtering.
-
-Grayscale   Y = 0.299 R + 0.587 G + 0.114 B  (OpenCV's luminance weights)
-Median      each pixel is replaced by the median of its k x k neighbourhood,
-            which removes isolated noisy pixels while keeping particle edges sharp.
-"""
+#Stage 1 - Image processing: grayscale conversion and median filtering
 
 from __future__ import annotations
 

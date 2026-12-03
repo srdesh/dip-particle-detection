@@ -1,23 +1,4 @@
-"""2D ground truth projected from the dataset's 3D particle structures.
-
-The dataset stores, for every image, the radius and 3D position of each spherical
-particle. The renders were produced by `blender_powder.py` with:
-
-  * particle positions on [0,1]^3 scaled to a box of 11 x 11 x 2 Blender units,
-    centred on the origin;
-  * Blender's default perspective camera (35 mm lens, 32 mm sensor) at z = 10,
-    looking straight down;
-  * 1024 x 1024 output at the default 50 % resolution scale => 512 x 512 pixels.
-
-Projecting each sphere through that camera gives its image position and radius.
-Drawing the spheres far-to-near (painter's algorithm) yields a visible-instance
-label map, i.e. per-pixel ground truth for both foreground/background
-segmentation and individual particle detection.
-
-Approximation: a sphere off the optical axis projects to a slightly elongated
-ellipse (up to ~10 % at the image corners); we draw circles. This is accurate to
-about one pixel for most particles and is documented as a limitation.
-"""
+#2D ground truth projected from the dataset's 3D particle structures
 
 from __future__ import annotations
 

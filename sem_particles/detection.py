@@ -1,10 +1,4 @@
-"""Stage 4 - Particle detection by connected component analysis.
-
-Every group of foreground pixels that touch each other becomes one particle.
-With 4-connectivity, pixels belong together only if they share an edge; with
-8-connectivity, diagonal neighbours are joined as well. Particles that touch in
-the binary mask are therefore counted as one object.
-"""
+#Stage 4 - Particle detection by connected component analysis
 
 from __future__ import annotations
 

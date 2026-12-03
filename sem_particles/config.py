@@ -1,4 +1,4 @@
-"""Pipeline configuration: every tunable parameter of the method lives here."""
+#Pipeline configuration: Have all the parameters
 
 from __future__ import annotations
 

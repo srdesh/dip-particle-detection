@@ -1,18 +1,4 @@
-"""Evaluation against the projected ground truth.
-
-Pixel level  (answers the research question directly: particle vs background)
-    precision, recall, IoU (Jaccard), accuracy.
-
-Object level (how well individual particles are detected)
-    Predicted and ground-truth particles are matched one-to-one, greedily by
-    IoU, and a pair counts as a true positive when IoU >= 0.5.
-    Ground-truth particles whose visible area is below `min_area` are ignored,
-    since they are effectively invisible (the same limit the pipeline uses).
-
-Size level
-    For matched pairs, the error between measured and true visible
-    equivalent diameters.
-"""
+#Evaluation against the projected ground truth
 
 from __future__ import annotations
 

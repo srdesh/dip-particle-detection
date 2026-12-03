@@ -1,4 +1,4 @@
-"""End-to-end pipeline tying the five methodology stages together."""
+#Pipeline tying the five methodology stages together
 
 from __future__ import annotations
 

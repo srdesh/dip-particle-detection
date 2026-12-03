@@ -1,14 +1,4 @@
-"""Dataset discovery and loading for the DeCost & Holm synthetic SEM powder dataset.
-
-Expected layout (as distributed with the Data in Brief article):
-
-    dataset/
-      a-lognormal-loc0.1-shape0.5/
-        particles/particles1.json ... particles256.json   (3D ground truth)
-        renders/particles1.png   ... particles256.png    (512x512 SEM-like renders)
-      b-lognormal-loc0.1-shape0.6/
-      ... (8 size-distribution classes, 256 images each = 2048 images)
-"""
+#Dataset discovery and loading for the DeCost & Holm synthetic SEM powder dataset
 
 from __future__ import annotations
 

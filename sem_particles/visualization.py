@@ -1,4 +1,4 @@
-"""Figures for the report: pipeline steps, overlays, error maps, distributions, comparisons."""
+#Figures for the report: pipeline steps, overlays, error maps, distributions, comparisons
 
 from __future__ import annotations
 

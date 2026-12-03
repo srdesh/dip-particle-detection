@@ -1,23 +1,4 @@
-"""Stage 5 - Feature extraction: four size and shape descriptors per detected particle.
-
-    Area           A = number of pixels in the particle                       (px^2)
-    Radius         R = mean distance from the particle's centroid to its      (px)
-                       outer boundary (measured to the outer edge of the
-                       boundary pixels, i.e. + 0.5 px)
-    Perimeter      P = 2 * pi * R                                             (px)
-    Diameter       d = sqrt(4A / pi)   equivalent circle diameter             (px)
-                       (diameter of a circle with the same area)
-    Circularity    C = 4 * pi * A / P^2  (= A / (pi R^2))                     (0-1)
-                       (1 for a perfect circle, lower for irregular shapes
-                        and merged clusters)
-
-R is measured from the boundary rather than derived from the area: if R were
-sqrt(A / pi), P would follow from A and circularity would always equal 1.
-Pixelisation can push C slightly above 1, so it is capped at 1.
-
-The centroid and a border flag are kept as metadata so particles can be located
-and border-cut particles filtered out.
-"""
+#Stage 5 - Feature extraction: Area, Radius, Perimeter, Diameter, Circularity
 
 from __future__ import annotations
 
